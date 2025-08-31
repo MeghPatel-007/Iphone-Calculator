@@ -23,4 +23,4 @@ The UI closely matches the iPhone calculator and supports basic arithmetic opera
 ## 💻 How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/MeghPatel-007/iphone-calculator.git
+   git clone https://github.com/MeghPatel-007Iphone-Calculator.git
